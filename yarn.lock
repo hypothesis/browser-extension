@@ -2606,13 +2606,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/chrome@npm:^0.1.42":
-  version: 0.1.42
-  resolution: "@types/chrome@npm:0.1.42"
+"@types/chrome@npm:^0.3.10":
+  version: 0.3.10
+  resolution: "@types/chrome@npm:0.3.10"
   dependencies:
-    "@types/filesystem": "*"
     "@types/har-format": "*"
-  checksum: 32f981b320db6851a85ad80abb2b812ce8b7f21846a9a149c5e1ac1230242aeb783306628dec27253383b16253abd7affd18e8d76fd56da32e059f40060f4d0c
+  checksum: 1b8f8b9d103b51ccc83a5652c0469d8331a1a82858b7e5b3956cfd30284f68e3dc64b000207f6becbf285b81a4d7e484b344c9b1bfec30340a6bd31b1e753f62
   languageName: node
   linkType: hard
 
@@ -2634,22 +2633,6 @@ __metadata:
   version: 1.0.8
   resolution: "@types/estree@npm:1.0.8"
   checksum: bd93e2e415b6f182ec4da1074e1f36c480f1d26add3e696d54fb30c09bc470897e41361c8fd957bf0985024f8fbf1e6e2aff977d79352ef7eb93a5c6dcff6c11
-  languageName: node
-  linkType: hard
-
-"@types/filesystem@npm:*":
-  version: 0.0.32
-  resolution: "@types/filesystem@npm:0.0.32"
-  dependencies:
-    "@types/filewriter": "*"
-  checksum: 4b9079d200a3b241722b90e1c5806c4b32c4dac87d42a1c7ef76a2c0dafdbe7d5f1a379b873ad5de73622b44de6599e1522908f67b938d54e785bd1c36e302a0
-  languageName: node
-  linkType: hard
-
-"@types/filewriter@npm:*":
-  version: 0.0.28
-  resolution: "@types/filewriter@npm:0.0.28"
-  checksum: e558fd6aed0444e5512037f51ae21d43628012c20a2149b9d9aa4cef029a4a36c7d46cbce430ecac3beedf9a55ac0f9751acd83cec67236c22bbe988d7c46d04
   languageName: node
   linkType: hard
 
@@ -5777,7 +5760,7 @@ __metadata:
     "@rollup/plugin-multi-entry": ^7.1.0
     "@rollup/plugin-node-resolve": ^16.0.3
     "@rollup/plugin-replace": ^6.0.3
-    "@types/chrome": ^0.1.42
+    "@types/chrome": ^0.3.10
     "@vitest/browser": ^4.1.12
     "@vitest/browser-playwright": ^4.1.12
     "@vitest/coverage-istanbul": ^4.1.12
